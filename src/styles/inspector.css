@@ -1,0 +1,4 @@
+/* Styles of the inspector sidebar. Loaded as a string into its Shadow DOM (see inspector/index.jsx). */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;

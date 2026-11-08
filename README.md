@@ -33,6 +33,7 @@ Simple shortcuts and tools to save time.
     <img src="src/media/screenshots/3.png" width="48%"/>
     <img src="src/media/screenshots/4.png" width="48%"/>
     <img src="src/media/screenshots/5.png" width="48%"/>
+    <img src="src/media/screenshots/6.png" width="48%"/>
 </p>
 
 ## Installation
@@ -40,29 +41,41 @@ Simple shortcuts and tools to save time.
 - Install from <a href="https://addons.mozilla.org/en-US/firefox/addon/odoo-utility/">Firefox Add-ons</a>
 
 ## Features
-- Bookmark of daily used links.
-- Quick login buttons on login page.
+- Inspector sidebar (Odoo 17+): pick any field, button or list column to see its technical name, value,
+  why it is hidden or read-only, and where it is defined.
+  The View tab lists every field of the form, list or kanban view, searchable and filterable by hidden / read-only / required.
+  Odoo stays fully visible beside the sidebar, and the sidebar follows what you do in Odoo. Drag its edge to resize it.
+  Open it with <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd> or from the popup.
+- PDF and HTML buttons next to each report in Odoo's Print menu (Odoo 17+), to open the report in a new tab as a PDF or as a web page (can be turned off in Settings).
+- Quick links to the Odoo pages you use every day.
+- Quick login buttons on the login page, with your own users.
 - Jump straight to Odoo.sh projects.
-- Light/Dark theme.
+- Light and dark theme.
 
 ## Development
 
-Install modules
+Install the packages
 
 ```
 npm install
 ```
 
-Prepare build for Chrome
+Build for Chrome
 
 ```
 npm run build:chrome
 ```
 
-Prepare build for Firefox
+Build for Firefox
 
 ```
 npm run build:firefox
+```
+
+Rebuild on every change while developing (then reload the extension in the browser)
+
+```
+npm run watch
 ```
 
 ## Contributors
