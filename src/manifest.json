@@ -1,8 +1,8 @@
 {
     "manifest_version": 3,
     "name": "Odoo Utility",
-    "version": "4.2",
-    "description": "Simple shortcuts and tools to save time",
+    "version": "5.1",
+    "description": "Simple shortcuts and tools to save time.",
     "action": {
         "default_popup": "popup.html",
         "default_icon": {
@@ -21,13 +21,21 @@
     "background": {
         "service_worker": "background.js"
     },
+    "commands": {
+        "toggle-inspector": {
+            "suggested_key": {
+                "default": "Alt+Shift+C"
+            },
+            "description": "Open or close the Odoo inspector"
+        }
+    },
     "content_scripts": [
         {
             "matches": [
                 "https://www.odoo.sh/project"
             ],
             "js": [
-                "odooshScript.js"
+                "odooshSync.js"
             ]
         },
         {
@@ -35,23 +43,28 @@
                 "<all_urls>"
             ],
             "js": [
-                "contentScript.js"
+                "quickLogin.js",
+                "reportHtml.js",
+                "inspectorButton.js"
             ]
+        },
+        {
+            "matches": [
+                "<all_urls>"
+            ],
+            "js": [
+                "reportHtmlButtons.js"
+            ],
+            "world": "MAIN"
         }
     ],
     "offline_enabled": true,
     "options_page": "options.html",
     "permissions": [
-        "storage"
+        "storage",
+        "scripting"
     ],
-    "web_accessible_resources": [
-        {
-            "resources": [
-                "pageScript.js"
-            ],
-            "matches": [
-                "<all_urls>"
-            ]
-        }
+    "host_permissions": [
+        "<all_urls>"
     ]
 }

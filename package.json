@@ -6,8 +6,9 @@
   "license": "ISC",
   "description": "",
   "scripts": {
-    "build:chrome": "npx webpack",
-    "build:firefox": "npx webpack --env=browser=firefox"
+    "build:chrome": "webpack --mode production",
+    "build:firefox": "webpack --mode production --env browser=firefox",
+    "watch": "webpack --watch"
   },
   "devDependencies": {
     "@babel/preset-env": "^7.26.0",
@@ -23,11 +24,9 @@
     "webpack-cli": "^5.1.4"
   },
   "dependencies": {
-    "@headlessui/react": "^2.2.0",
     "@heroicons/react": "^2.2.0",
     "autoprefixer": "^10.4.20",
     "babel-loader": "^9.2.1",
-    "bootstrap-icons": "^1.11.3",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "tailwindcss": "^3.4.15"

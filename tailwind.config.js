@@ -23,6 +23,16 @@ module.exports = {
       },
       fontFamily: {
         sans: ['Lexend Deca', ...defaultTheme.fontFamily.sans]
+      },
+      keyframes: {
+        beat: {
+          '0%, 30%, 100%': { transform: 'scale(1)' },
+          '12%': { transform: 'scale(1.3)' },
+        }
+      },
+      animation: {
+        beat: 'beat 2s ease-in-out infinite',
+        turn: 'spin 0.8s cubic-bezier(0.3, 1.5, 0.5, 1)', // `spin` comes with Tailwind
       }
     }
   },
